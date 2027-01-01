@@ -2,6 +2,7 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\authentication;
+use App\Http\Controllers\looping_conditions;
 
 Route::get('/', function () {
     return view('welcome');
@@ -12,3 +13,4 @@ Route::get('/', function () {
 // });
 
 Route::get('login/{type}',[authentication::class,'login']);
+Route::get('loop',[looping_conditions::class,'loop']);
